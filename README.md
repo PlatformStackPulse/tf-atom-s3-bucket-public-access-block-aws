@@ -52,7 +52,7 @@ Configures the S3 bucket public access block settings, preventing any public acc
 
 ```hcl
 module "public_access_block" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-public-access-block-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-public-access-block-aws.git?ref=v1.1.0"
 
   # tf-label context (namespace / stage / name, or inherit via context)
   context = module.this.context
